@@ -1,0 +1,22 @@
+{
+  "section_A": {
+    "duplicate_keys": 13,
+    "resolved": 13,
+    "unresolved": []
+  },
+  "section_B": {
+    "samples_checked": 35176,
+    "image_valid_but_nonfinite_total": 0,
+    "world_valid_but_nonfinite_total": 176660448,
+    "world_samples_affected": 22380,
+    "geo_nonfinite_samples": 0
+  },
+  "section_C_rule_counts": {
+    "n_frames <= 2": 15,
+    "n_frames < 10": 420,
+    "frame_ratio < 0.5 and duration > 0.5": 1059,
+    "frame_ratio < 0.8 and duration > 0.5": 1250,
+    "frames_per_word < 1": 41,
+    "frames_per_word < 2": 158
+  }
+}

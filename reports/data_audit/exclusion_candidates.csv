@@ -1,0 +1,33 @@
+sample_key,split,source_fps,n_frames,duration,frame_ratio,sentence,flag_broken_ratio,flag_tiny,flag_near_zero_duration
+train_09KiqMdCSKc_2,train,24.0,2,0.08000000000000007,1.0416666666666659,The first step is eye shadow base.,False,True,True
+train_0E4mKYwAhOs_7,train,24.0,131,14.18,0.38493182886694877,You're going to jump up and land on the opposite toe and step forward.,True,False,False
+train_157GUBMm-Yc_14,train,24.0,15,1.5,0.4166666666666667,They can be more than happy to help you.,True,False,False
+train_15XTbrrGLDY_15,train,24.0,13,7.700000000000003,0.07034632034632032,"Alright, take a nice deep breath for me again.",True,False,False
+train_16W1jnZzfi4_25,train,24.0,82,31.130000000000024,0.10975479173359023,"I don't know if you can see that paint flying but she is flying around, and there's your car primed out we'll wait about a hour, we'll be able to put some color on there.",True,False,False
+train_1g8yWLfws8I_16,train,24.0,13,3.219999999999999,0.16821946169772262,"Push that in there, and we're ready to do the trimming on the bowl.",True,False,False
+train_1g93sGtZViI_15,train,24.0,61,10.019999999999996,0.2536593479707253,"That's a red one, here's a blue one and you match the backgrounds with the color that you want to show.",True,False,False
+train_1ikV8IVFpBw_10,train,24.0,51,9.61999999999999,0.22089397089397111,That's pretty much what taping is.,True,False,False
+train_1m26k_CAHlQ_13,train,24.0,41,3.6099999999999994,0.4732225300092337,It won't be able to balance good on the wood block.,True,False,False
+train_1mrUTikYY-c_34,train,24.0,15,3.1700000000000017,0.19716088328075698,"And it, what I call it is a surf board bondo, you know what I mean.",True,False,False
+train_2-JvO5SCsCc_16,train,24.0,57,8.14,0.2917690417690417,"So just always, you know, ask questions, and assess based off of systems that are already set up in place.",True,False,False
+train_5q5q5d8vP24_13,train,24.0,101,10.52000000000001,0.4000316856780731,"If you're between clubs and you're using the hammer swing, go with the longer club and swing easy when you're in between two clubs on the course.",True,False,False
+train_BJZFpsaYwgI_12,train,24.0,37,3.3299999999999983,0.4629629629629632,Those are very big safety things.,True,False,False
+train_CJ8RyW9pzKU_6,train,24.0,2,0.10999999999999943,0.7575757575757615,Good.,False,True,False
+train_D0T7ho08Q3o_25,train,30.0,2,0.10999999999999943,0.7272727272727311,Good.,False,True,False
+train_D2LgxrX72No_5,train,23.976023976023978,35,3.539999999999999,0.4123705273069681,Anybody can wear this no matter how big they are.,True,False,False
+train_DDbXcFzIXH4_12,train,24.0,53,5.400000000000006,0.4089506172839502,And then draw your buttons to make it an actual button down collar.,True,False,False
+train_DV0RkzXMDQc_7,train,23.976023976023978,17,2.0,0.3545208333333333,"So remember, it's your massage, and that's how you want to get a massage.",True,False,False
+train__93xgBE3NgA_2,train,24.0,1,0.030000000000001137,1.3888888888888362,Delicious fluffy white rice.,False,True,True
+train_a3kZdrIq20o_0,train,24.0,2,0.09000000000000002,0.9259259259259257,Hi!,False,True,True
+train_brD68XY2rZs_18,train,24.0,1,0.04999999999999716,0.8333333333333807,Just keep moving open space.,False,True,True
+train_celb3UJ9_Ko_19,train,24.0,17,4.769999999999996,0.14849755415793164,"Just enjoy the process, be patient with yourself and have a good time.",True,False,False
+train_dZztN9Ewuzo_14,train,24.0,2,0.10999999999999943,0.7575757575757615,Knee.,False,True,False
+train_dbSAB8F8GYc_11,train,30.0,2,0.12000000000000455,0.6666666666666414,Good.,False,True,False
+test_fzegqlecOD8_0,test,24.0,2,0.11000000000000004,0.7575757575757572,O.K.,False,True,False
+test_fzrJBu2qsM8_11,test,24.0,1,1.2999999999999972,0.032051282051282125,And a delicious salad.,True,True,False
+test_g0fgci8L_rc_25,test,24.0,16,1.5999999999999943,0.41666666666666813,Now we're ready to attach these guys in there.,True,False,False
+train_09KiqMdCSKc_16,train,24.0,1,0.010000000000005116,4.166666666664535,I'm just piling it on.,False,True,True
+train_01G_nWgaYAQ_10,train,24.0,1,0.010000000000005116,4.166666666664535,"As you put the nose band on, the nose band should be snugged.",False,True,True
+train_48QmLVn7fqQ_24,train,24.0,1,3.1299999999999955,0.013312034078807261,"Fairly simple, straight forward, good, basic outfit.",True,True,False
+val_a5yNwUSiYpA_12-5-rgb_front,val,30.0,1,0.01999999999999602,2.000000000000398,"If going real light, you want to to about ten to fifteen.",False,True,True
+train_2ZOSvpNBx5M_2-3-rgb_front,train,24.0,1,0.010000000000005116,4.166666666664535,That's why I have this bucket here.,False,True,True

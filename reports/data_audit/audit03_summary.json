@@ -1,0 +1,44 @@
+{
+  "seed": 0,
+  "candidates_total": 32,
+  "candidates_by_flag": {
+    "flag_tiny": 15,
+    "flag_near_zero_duration": 8,
+    "flag_broken_ratio": 19
+  },
+  "candidate_verdicts": {
+    "DISCONTINUOUS: frames lost -> likely exclude": 17,
+    "UNUSABLE: <=2 frames": 15
+  },
+  "aspect_used": 1.7777777777777777,
+  "coords_frac_outside_0_1_max_xy": 0.2524861333329856,
+  "norm_mean_snr_per_variant": {
+    "center_scale": 2.0091,
+    "center_scale_frame": 1.9845,
+    "center": 1.8843,
+    "orig": 1.221,
+    "aspect": 1.0984
+  },
+  "norm_best_variant_per_block": {
+    "face_asl": "center_scale",
+    "left_hand": "center_scale_frame",
+    "pose": "center_scale_frame",
+    "right_hand": "center_scale"
+  },
+  "shoulder_width_std_within_video": 0.004563033838848712,
+  "shoulder_width_std_between_videos": 0.017362671982317446,
+  "n_frames_percentiles_all_clean": {
+    "0.5": 127.0,
+    "0.75": 212.0,
+    "0.9": 328.0,
+    "0.95": 424.0,
+    "0.99": 676.6
+  },
+  "spearman_frames_words": 0.8538135442035755,
+  "face_valid_mean": 0.5579953460038014,
+  "face_frames_all_missing": 0.44200465399619876,
+  "face_frames_partial": 0.0,
+  "overlapping_segment_pairs": 80,
+  "clips_with_gap_gt_3x": 0,
+  "clips_sampled": 4182
+}

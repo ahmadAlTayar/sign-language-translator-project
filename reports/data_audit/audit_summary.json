@@ -1,0 +1,30 @@
+{
+    "dataset": {
+        "metadata_samples": 35176,
+        "shards": 2534,
+        "total_storage_mb": 11415.85
+    },
+    "metadata": {
+        "duplicate_sample_keys": 0,
+        "duplicate_video_ids": 32720,
+        "invalid_durations": 0,
+        "invalid_frames": 0,
+        "empty_sentences": 0
+    },
+    "landmarks": {
+        "scanned_samples": 35189,
+        "missing_arrays": 0,
+        "shape_errors": 0,
+        "nan_samples": 101534,
+        "inf_samples": 0
+    },
+    "leakage": {
+        "cross_split_videos": 0,
+        "cross_split_sentences": 67
+    },
+    "temporal": {
+        "samples_scanned": 35181,
+        "duplicate_timestamps": 0,
+        "negative_intervals": 0
+    }
+}

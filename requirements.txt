@@ -1,0 +1,21 @@
+# PyTorch with CUDA 12.8 (RTX 3070) must come from the PyTorch index, so install it first:
+#   pip install torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cu128
+# then:
+#   pip install -r requirements.txt
+torch==2.10.0
+numpy>=2.3
+pandas>=2.3
+pyarrow>=20
+PyYAML>=6.0
+tqdm>=4.67
+transformers>=5.27
+sentencepiece>=0.2
+sacrebleu>=2.4
+
+# notebooks
+matplotlib>=3.10
+seaborn>=0.13
+scipy>=1.16
+
+# tests
+pytest>=8

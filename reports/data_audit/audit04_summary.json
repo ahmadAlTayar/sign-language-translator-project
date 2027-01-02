@@ -1,0 +1,91 @@
+{
+  "seed": 0,
+  "n_samples": 35176,
+  "words_per_sentence_percentiles": {
+    "0.5": 15.0,
+    "0.9": 33.0,
+    "0.95": 41.0,
+    "0.99": 61.25,
+    "0.999": 97.82500000000437
+  },
+  "empty_sentences": 0,
+  "exact_sentences_across_splits": 67,
+  "val_normalized_in_train_%": 2.93,
+  "test_normalized_in_train_%": 3.28,
+  "word_level": [
+    {
+      "lowercase": false,
+      "min_freq": 1,
+      "vocab_size": 17424,
+      "val_OOV_token_%": 2.16,
+      "val_sentences_with_OOV_%": 29.0,
+      "test_OOV_token_%": 2.33,
+      "test_sentences_with_OOV_%": 29.5
+    },
+    {
+      "lowercase": false,
+      "min_freq": 2,
+      "vocab_size": 10847,
+      "val_OOV_token_%": 3.02,
+      "val_sentences_with_OOV_%": 38.3,
+      "test_OOV_token_%": 3.19,
+      "test_sentences_with_OOV_%": 38.2
+    },
+    {
+      "lowercase": false,
+      "min_freq": 3,
+      "vocab_size": 8136,
+      "val_OOV_token_%": 3.76,
+      "val_sentences_with_OOV_%": 44.2,
+      "test_OOV_token_%": 3.91,
+      "test_sentences_with_OOV_%": 44.3
+    },
+    {
+      "lowercase": false,
+      "min_freq": 5,
+      "vocab_size": 5724,
+      "val_OOV_token_%": 4.95,
+      "val_sentences_with_OOV_%": 51.5,
+      "test_OOV_token_%": 5.1,
+      "test_sentences_with_OOV_%": 51.9
+    },
+    {
+      "lowercase": true,
+      "min_freq": 1,
+      "vocab_size": 15391,
+      "val_OOV_token_%": 1.75,
+      "val_sentences_with_OOV_%": 25.5,
+      "test_OOV_token_%": 2.01,
+      "test_sentences_with_OOV_%": 26.6
+    },
+    {
+      "lowercase": true,
+      "min_freq": 2,
+      "vocab_size": 9952,
+      "val_OOV_token_%": 2.57,
+      "val_sentences_with_OOV_%": 34.2,
+      "test_OOV_token_%": 2.77,
+      "test_sentences_with_OOV_%": 34.8
+    },
+    {
+      "lowercase": true,
+      "min_freq": 3,
+      "vocab_size": 7617,
+      "val_OOV_token_%": 3.28,
+      "val_sentences_with_OOV_%": 40.7,
+      "test_OOV_token_%": 3.38,
+      "test_sentences_with_OOV_%": 40.8
+    },
+    {
+      "lowercase": true,
+      "min_freq": 5,
+      "vocab_size": 5429,
+      "val_OOV_token_%": 4.41,
+      "val_sentences_with_OOV_%": 48.9,
+      "test_OOV_token_%": 4.54,
+      "test_sentences_with_OOV_%": 48.7
+    }
+  ],
+  "sentencepiece": [],
+  "pretrained": []
+}

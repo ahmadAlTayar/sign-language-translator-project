@@ -218,3 +218,34 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- Project-specific ----
+# Dataset (~12 GB) - never commit
+data/
+
+# Large regenerable audit outputs (re-create by running the notebooks)
+reports/data_audit/landmark_audit.csv
+reports/data_audit/mask_consistency_per_sample.csv
+reports/data_audit/timestamp_audit.csv
+reports/data_audit/tokenizer_experiments/
+
+# Training artifacts
+checkpoints/
+runs/
+outputs/
+wandb/
+*.pt
+*.pth
+*.ckpt
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db

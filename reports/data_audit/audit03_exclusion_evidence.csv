@@ -1,0 +1,33 @@
+sample_key,split,n_meta,n_arr,duration,source_fps,frame_ratio,ts_span_s,median_dt_s,max_gap_s,monotonic,eff_fps,pose_ok_frames,hand_frames,face_valid,words,flags,sentence,suggested
+train_09KiqMdCSKc_2,train,2,2,0.08000000000000007,24.0,1.0417,0.042,0.042,0.042,True,25.0,2,2,0.0,7,"tiny,near_zero_duration",The first step is eye shadow base.,UNUSABLE: <=2 frames
+train_0E4mKYwAhOs_7,train,131,131,14.18,24.0,0.3849,5.416,0.042,0.042,True,9.24,131,124,0.0,14,broken_ratio,You're going to jump up and land on the opposite toe and step forward.,DISCONTINUOUS: frames lost -> likely exclude
+train_157GUBMm-Yc_14,train,15,15,1.5,24.0,0.4167,0.584,0.042,0.042,True,10.0,15,15,1.0,9,broken_ratio,They can be more than happy to help you.,DISCONTINUOUS: frames lost -> likely exclude
+train_15XTbrrGLDY_15,train,13,13,7.700000000000003,24.0,0.0703,0.5,0.042,0.042,True,1.69,13,13,1.0,9,broken_ratio,"Alright, take a nice deep breath for me again.",DISCONTINUOUS: frames lost -> likely exclude
+train_16W1jnZzfi4_25,train,82,82,31.130000000000024,24.0,0.1098,3.375,0.042,0.042,True,2.63,82,81,1.0,35,broken_ratio,I don't know if you can see that paint flying but she is flying around,DISCONTINUOUS: frames lost -> likely exclude
+train_1g8yWLfws8I_16,train,13,13,3.219999999999999,24.0,0.1682,0.5,0.042,0.042,True,4.04,13,13,1.0,14,broken_ratio,"Push that in there, and we're ready to do the trimming on the bowl.",DISCONTINUOUS: frames lost -> likely exclude
+train_1g93sGtZViI_15,train,61,61,10.019999999999996,24.0,0.2537,2.5,0.042,0.042,True,6.09,61,61,1.0,21,broken_ratio,"That's a red one, here's a blue one and you match the backgrounds with",DISCONTINUOUS: frames lost -> likely exclude
+train_1ikV8IVFpBw_10,train,51,51,9.61999999999999,24.0,0.2209,2.083,0.042,0.042,True,5.3,51,51,1.0,6,broken_ratio,That's pretty much what taping is.,DISCONTINUOUS: frames lost -> likely exclude
+train_1m26k_CAHlQ_13,train,41,41,3.6099999999999994,24.0,0.4732,1.666,0.042,0.042,True,11.36,41,41,1.0,11,broken_ratio,It won't be able to balance good on the wood block.,DISCONTINUOUS: frames lost -> likely exclude
+train_1mrUTikYY-c_34,train,15,15,3.1700000000000017,24.0,0.1972,0.584,0.042,0.042,True,4.73,15,15,0.0,16,broken_ratio,"And it, what I call it is a surf board bondo, you know what I mean.",DISCONTINUOUS: frames lost -> likely exclude
+train_2-JvO5SCsCc_16,train,57,57,8.14,24.0,0.2918,2.334,0.042,0.042,True,7.0,57,57,1.0,20,broken_ratio,"So just always, you know, ask questions, and assess based off of syste",DISCONTINUOUS: frames lost -> likely exclude
+train_5q5q5d8vP24_13,train,101,101,10.52000000000001,24.0,0.4,4.167,0.042,0.042,True,9.6,101,99,1.0,27,broken_ratio,"If you're between clubs and you're using the hammer swing, go with the",DISCONTINUOUS: frames lost -> likely exclude
+train_BJZFpsaYwgI_12,train,37,37,3.3299999999999983,24.0,0.463,1.5,0.042,0.042,True,11.11,37,29,1.0,6,broken_ratio,Those are very big safety things.,DISCONTINUOUS: frames lost -> likely exclude
+train_CJ8RyW9pzKU_6,train,2,2,0.10999999999999943,24.0,0.7576,0.041,0.041,0.041,True,18.18,2,2,0.0,1,tiny,Good.,UNUSABLE: <=2 frames
+train_D0T7ho08Q3o_25,train,2,2,0.10999999999999943,30.0,0.7273,0.033,0.033,0.033,True,18.18,2,2,0.0,1,tiny,Good.,UNUSABLE: <=2 frames
+train_D2LgxrX72No_5,train,35,35,3.539999999999999,23.976023976023978,0.4124,1.418,0.042,0.042,True,9.89,35,12,1.0,10,broken_ratio,Anybody can wear this no matter how big they are.,DISCONTINUOUS: frames lost -> likely exclude
+train_DDbXcFzIXH4_12,train,53,53,5.400000000000006,24.0,0.409,2.167,0.042,0.042,True,9.81,53,17,1.0,13,broken_ratio,And then draw your buttons to make it an actual button down collar.,DISCONTINUOUS: frames lost -> likely exclude
+train_DV0RkzXMDQc_7,train,17,17,2.0,23.976023976023978,0.3545,0.667,0.042,0.042,True,8.5,17,17,1.0,14,broken_ratio,"So remember, it's your massage, and that's how you want to get a massa",DISCONTINUOUS: frames lost -> likely exclude
+train__93xgBE3NgA_2,train,1,1,0.030000000000001137,24.0,1.3889,0.0,,,True,33.33,1,0,0.0,4,"tiny,near_zero_duration",Delicious fluffy white rice.,UNUSABLE: <=2 frames
+train_a3kZdrIq20o_0,train,2,2,0.09000000000000002,24.0,0.9259,0.042,0.042,0.042,True,22.22,2,2,0.0,1,"tiny,near_zero_duration",Hi!,UNUSABLE: <=2 frames
+train_brD68XY2rZs_18,train,1,1,0.04999999999999716,24.0,0.8333,0.0,,,True,20.0,1,1,1.0,5,"tiny,near_zero_duration",Just keep moving open space.,UNUSABLE: <=2 frames
+train_celb3UJ9_Ko_19,train,17,17,4.769999999999996,24.0,0.1485,0.667,0.042,0.042,True,3.56,17,0,1.0,13,broken_ratio,"Just enjoy the process, be patient with yourself and have a good time.",DISCONTINUOUS: frames lost -> likely exclude
+train_dZztN9Ewuzo_14,train,2,2,0.10999999999999943,24.0,0.7576,0.041,0.041,0.041,True,18.18,2,2,1.0,1,tiny,Knee.,UNUSABLE: <=2 frames
+train_dbSAB8F8GYc_11,train,2,2,0.12000000000000455,30.0,0.6667,0.034,0.034,0.034,True,16.67,2,2,1.0,1,tiny,Good.,UNUSABLE: <=2 frames
+test_fzegqlecOD8_0,test,2,2,0.11000000000000004,24.0,0.7576,0.042,0.042,0.042,True,18.18,2,2,0.0,1,tiny,O.K.,UNUSABLE: <=2 frames
+test_fzrJBu2qsM8_11,test,1,1,1.2999999999999972,24.0,0.0321,0.0,,,True,0.77,1,1,1.0,4,"tiny,broken_ratio",And a delicious salad.,UNUSABLE: <=2 frames
+test_g0fgci8L_rc_25,test,16,16,1.5999999999999943,24.0,0.4167,0.625,0.042,0.042,True,10.0,16,16,1.0,9,broken_ratio,Now we're ready to attach these guys in there.,DISCONTINUOUS: frames lost -> likely exclude
+train_09KiqMdCSKc_16,train,1,1,0.010000000000005116,24.0,4.1667,0.0,,,True,100.0,1,1,0.0,5,"tiny,near_zero_duration",I'm just piling it on.,UNUSABLE: <=2 frames
+train_01G_nWgaYAQ_10,train,1,1,0.010000000000005116,24.0,4.1667,0.0,,,True,100.0,1,1,0.0,13,"tiny,near_zero_duration","As you put the nose band on, the nose band should be snugged.",UNUSABLE: <=2 frames
+train_48QmLVn7fqQ_24,train,1,1,3.1299999999999955,24.0,0.0133,0.0,,,True,0.32,1,1,0.0,7,"tiny,broken_ratio","Fairly simple, straight forward, good, basic outfit.",UNUSABLE: <=2 frames
+val_a5yNwUSiYpA_12-5-rgb_front,val,1,1,0.01999999999999602,30.0,2.0,0.0,,,True,50.0,1,1,0.0,12,"tiny,near_zero_duration","If going real light, you want to to about ten to fifteen.",UNUSABLE: <=2 frames
+train_2ZOSvpNBx5M_2-3-rgb_front,train,1,1,0.010000000000005116,24.0,4.1667,0.0,,,True,100.0,1,1,0.0,7,"tiny,near_zero_duration",That's why I have this bucket here.,UNUSABLE: <=2 frames

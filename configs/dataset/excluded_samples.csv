@@ -1,0 +1,50 @@
+sample_key,split,n_frames,duration,flags,reason
+test_fzegqlecOD8_0,test,2,0.11,tiny,UNUSABLE: <=2 frames
+test_fzrJBu2qsM8_11,test,1,1.2999999999999972,"tiny,broken_ratio",UNUSABLE: <=2 frames
+test_g0fgci8L_rc_25,test,16,1.5999999999999943,broken_ratio,DISCONTINUOUS: frames lost
+train_01G_nWgaYAQ_10,train,1,0.0100000000000051,"tiny,near_zero_duration",UNUSABLE: <=2 frames
+train_09KiqMdCSKc_16,train,1,0.0100000000000051,"tiny,near_zero_duration",UNUSABLE: <=2 frames
+train_09KiqMdCSKc_2,train,2,0.08,"tiny,near_zero_duration",UNUSABLE: <=2 frames
+train_0E4mKYwAhOs_7,train,131,14.18,broken_ratio,DISCONTINUOUS: frames lost
+train_0ybfW9vFAZ4_20,train,9,,no_hands,"NO HANDS: hands never detected, signer not signing"
+train_1-VX310yQTw_40,train,16,,no_hands,"NO HANDS: hands never detected, signer not signing"
+train_157GUBMm-Yc_14,train,15,1.5,broken_ratio,DISCONTINUOUS: frames lost
+train_15XTbrrGLDY_15,train,13,7.700000000000003,broken_ratio,DISCONTINUOUS: frames lost
+train_16W1jnZzfi4_25,train,82,31.130000000000024,broken_ratio,DISCONTINUOUS: frames lost
+train_1CsY0C0R2EI_0,train,9,,no_hands,"NO HANDS: hands never detected, signer not signing"
+train_1I6c2InPr0A_14,train,31,,no_hands,"NO HANDS: hands never detected, signer not signing"
+train_1g8yWLfws8I_16,train,13,3.219999999999999,broken_ratio,DISCONTINUOUS: frames lost
+train_1g93sGtZViI_15,train,61,10.019999999999996,broken_ratio,DISCONTINUOUS: frames lost
+train_1ikV8IVFpBw_10,train,51,9.61999999999999,broken_ratio,DISCONTINUOUS: frames lost
+train_1m26k_CAHlQ_13,train,41,3.61,broken_ratio,DISCONTINUOUS: frames lost
+train_1mrUTikYY-c_34,train,15,3.1700000000000017,broken_ratio,DISCONTINUOUS: frames lost
+train_2-JvO5SCsCc_16,train,57,8.14,broken_ratio,DISCONTINUOUS: frames lost
+train_23zpxZzNL-Q_12,train,21,,no_hands,"NO HANDS: hands never detected, signer not signing"
+train_2ZOSvpNBx5M_2-3-rgb_front,train,1,0.0100000000000051,"tiny,near_zero_duration",UNUSABLE: <=2 frames
+train_3-fARE8grc0_21,train,13,,no_hands,"NO HANDS: hands never detected, signer not signing"
+train_46WKIipNJt8_17,train,98,,no_hands,"NO HANDS: hands never detected, signer not signing"
+train_46WKIipNJt8_18,train,97,,no_hands,"NO HANDS: hands never detected, signer not signing"
+train_48DncKS_yN0_26,train,63,,no_hands,"NO HANDS: hands never detected, signer not signing"
+train_48DncKS_yN0_29,train,6,,no_hands,"NO HANDS: hands never detected, signer not signing"
+train_48QmLVn7fqQ_24,train,1,3.1299999999999955,"tiny,broken_ratio",UNUSABLE: <=2 frames
+train_49P4e1DLm6w_20,train,50,,no_hands,"NO HANDS: hands never detected, signer not signing"
+train_5q5q5d8vP24_13,train,101,10.52000000000001,broken_ratio,DISCONTINUOUS: frames lost
+train_BJZFpsaYwgI_12,train,37,3.3299999999999983,broken_ratio,DISCONTINUOUS: frames lost
+train_CJ8RyW9pzKU_6,train,2,0.1099999999999994,tiny,UNUSABLE: <=2 frames
+train_CQ4IY7EdxMQ_0,train,8,,no_hands,"NO HANDS: hands never detected, signer not signing"
+train_D0T7ho08Q3o_25,train,2,0.1099999999999994,tiny,UNUSABLE: <=2 frames
+train_D2LgxrX72No_5,train,35,3.539999999999999,broken_ratio,DISCONTINUOUS: frames lost
+train_DDbXcFzIXH4_12,train,53,5.400000000000006,broken_ratio,DISCONTINUOUS: frames lost
+train_DV0RkzXMDQc_7,train,17,2.0,broken_ratio,DISCONTINUOUS: frames lost
+train_DWvKuuJhmos_13,train,12,,no_hands,"NO HANDS: hands never detected, signer not signing"
+train_Eh697LCFjTw_0,train,3,,no_hands,"NO HANDS: hands never detected, signer not signing"
+train__93xgBE3NgA_2,train,1,0.0300000000000011,"tiny,near_zero_duration",UNUSABLE: <=2 frames
+train_a3kZdrIq20o_0,train,2,0.09,"tiny,near_zero_duration",UNUSABLE: <=2 frames
+train_brD68XY2rZs_18,train,1,0.0499999999999971,"tiny,near_zero_duration",UNUSABLE: <=2 frames
+train_celb3UJ9_Ko_19,train,17,4.769999999999996,broken_ratio,DISCONTINUOUS: frames lost
+train_celb3UJ9_Ko_6,train,77,,no_hands,"NO HANDS: hands never detected, signer not signing"
+train_celb3UJ9_Ko_7,train,34,,no_hands,"NO HANDS: hands never detected, signer not signing"
+train_dZztN9Ewuzo_14,train,2,0.1099999999999994,tiny,UNUSABLE: <=2 frames
+train_dbSAB8F8GYc_11,train,2,0.1200000000000045,tiny,UNUSABLE: <=2 frames
+train_f6LINKBu7io_18,train,78,,no_hands,"NO HANDS: hands never detected, signer not signing"
+val_a5yNwUSiYpA_12-5-rgb_front,val,1,0.019999999999996,"tiny,near_zero_duration",UNUSABLE: <=2 frames

@@ -1,0 +1,34 @@
+# Training settings for the gloss-free translator. Relative paths are resolved from the project root.
+# Each run keeps a copy of the settings it used in outputs/runs/<run_name>/train_config.json.
+
+run_name: t5small_v2
+data_config: configs/data.yaml
+output_dir: outputs/runs
+
+model:
+  pretrained: t5-small    # must be the same as text.tokenizer in data.yaml
+  part_dim: 128           # size of each body part's projection
+  conv_layers: 2          # each halves the clip length: 2 -> 4x shorter
+  dropout: 0.1
+  motion: true            # add how each point moved since the previous frame
+  hand_shape: true        # add hand points relative to the wrist, divided by hand size
+
+training:
+  epochs: 60
+  lr: 1.0e-4              # pretrained T5
+  frontend_lr: 1.0e-3     # new front-end, trained from scratch
+  weight_decay: 0.01
+  warmup_steps: 1000
+  label_smoothing: 0.1
+  grad_clip: 1.0
+  precision: bf16         # bf16 | fp32 (T5 is unstable in fp16, so fp16 is not offered)
+  monitor: val_loss       # val_loss | val_bleu: decides best.pt and early stopping
+  patience: 10            # stop after this many epochs without a better monitored value
+  log_every: 100          # steps
+  seed: 0
+
+evaluation:
+  batch_size: 64
+  max_new_tokens: 128
+  num_beams: 1            # greedy during training is fast; use beams for the final test
+  num_examples: 5         # predictions printed after each epoch
